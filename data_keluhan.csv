@@ -1,0 +1,39 @@
+﻿id,timestamp,nama,golongan,afiliasi,wilayah,kontak,isi_keluhan,lokasi_kejadian,golden_severity,golden_jenis_keluhan
+1,11/2/2026 10:21,Budi Santoso,Rumah Tangga,Tidak ada,DKI Jakarta,081200001234,"bang tolong dong, kabel listrik putus menjuntai di depan rumah, ada anak2 lewat, bahaya banget!! cepat ya","Gg. Melati 3, Pancoran",9,Kabel Bahaya
+2,11/2/2026 10:21,Sari Wulandari,Layanan Publik,Kementerian atau lembaga,Jawa Barat,,"saya dari instansi pemerintah, gedung kami mati listrik dari pagi, urgent sekali, mohon segera ditangani","Kav. 12, Depok",5,Mati Listrik
+3,11/2/2026 12:34,Sekretariat Ditjen Pajak,Layanan Publik,Kementerian atau lembaga,DKI Jakarta,(021)555-0199,"mohon pengecekan, tagihan bulan lalu berbeda dengan pemakaian, tidak terlalu mendesak, bisa ditindaklanjuti minggu depan",Gedung Djuanda 1,3,Tagihan
+4,11/2/2026 12:47,Yusuf,Rumah Tangga,BUMN atau BUMD,DKI Jakarta,0825468165135,"di rumah aku sudah padam listrik 1 jam, tolong kerumah untuk cek",Cipinang,5,Mati Listrik
+5,11/3/2026 14:10,Rani Prameswari,Rumah Tangga,Tidak ada,DKI Jakarta,081234567801,"listrik mati sejak jam 6 pagi, kulkas jadi tidak dingin dan anak saya mau sekolah online",Cempaka Putih,6,Mati Listrik
+6,11/3/2026 14:14,Dimas Kurniawan,Bisnis dan Usaha,Usaha swasta,Jawa Barat,081234567802,token di meteran sudah dibeli tapi angkanya selalu gagal dimasukkan. sudah coba berkali kali,Bekasi Timur,4,Meteran
+7,11/3/2026 14:19,Nadia Fitria,Layanan Publik,Pendidikan,DKI Jakarta,081234567803,lampu di beberapa kelas sering redup lalu terang lagi. takut perangkat komputer rusak,Kebayoran Baru,5,Tegangan Tidak Stabil
+8,11/3/2026 14:25,Bagus Setiawan,Industri,Usaha swasta,Banten,081234567804,tegangan turun terus sejak siang. mesin produksi berhenti dan pesanan tidak bisa selesai,Cilegon,8,Tegangan Tidak Stabil
+9,11/3/2026 14:31,Maya Lestari,Rumah Tangga,Tidak ada,Jawa Tengah,081234567805,kabel dari tiang dekat pagar rumah lepas dan nyaris kena atap. hujan deras sekarang,Banyumanik,9,Kabel Bahaya
+10,11/3/2026 14:37,Arif Maulana,Bisnis dan Usaha,Usaha swasta,DI Yogyakarta,081234567806,tagihan bulan ini naik banyak padahal toko beberapa hari tutup. mohon dicek pemakaiannya,Sleman,3,Tagihan
+11,11/3/2026 14:43,Siti Rahmah,Layanan Publik,Kesehatan,Jawa Timur,081234567807,"listrik mati di ruang tunggu puskesmas, genset sudah dipakai tapi kapasitasnya terbatas. urgent",Surabaya,8,Mati Listrik
+12,11/3/2026 14:49,Fajar Nugroho,Rumah Tangga,Tidak ada,Jawa Barat,081234567808,mau pasang listrik baru untuk rumah kontrakan. prosedur dan jadwal survey bagaimana ya,Depok,2,Pasang Baru
+13,11/3/2026 14:55,Intan Permata,Bisnis dan Usaha,Usaha swasta,DKI Jakarta,081234567809,petugas yang datang kemarin bilang akan kembali sore tapi tidak ada kabar sampai sekarang,Tanah Abang,4,Pelayanan
+14,11/3/2026 15:01,Rizky Aditya,Lainnya,Lainnya,Banten,081234567810,"meter di rumah bunyi terus dan layar kadang blank, pls bantu cek karena takut ada masalah",Tangerang Selatan,5,Meteran
+15,11/2/2026 8:12,Nara Putri,Rumah Tangga,Tidak ada,DKI Jakarta,,KABEL JATUH DEPAN RUMAH!!!,depan rumah,10,Kabel Bahaya
+16,11/2/2026 8:35,Raka Mahendra,Rumah Tangga,Tidak ada,Jawa Barat,,"Saya dari sekolah dekat sini, ada kabel terbuka di pagar rumah saya. kelihatannya tenang tapi please cek.",Kompleks Anggrek Blok C,9,Kabel Bahaya
+17,11/2/2026 9:06,Lina Kurnia,Rumah Tangga,Tidak ada,Jawa Tengah,,"listrik nyala-mati, meter juga sempat bunyi. kulkas jadi off beberapa kali",Perum Griya Asri 7,7,Tegangan Tidak Stabil
+18,11/2/2026 9:48,Dewi Kartika,Rumah Tangga,Tidak ada,DI Yogyakarta,,"DARURAT!!! lampu kamar tdk terang, padahal cuma satu lampu sih",Jalan Kenari 14,2,Tegangan Tidak Stabil
+19,11/2/2026 10:20,Farhan Akbar,Rumah Tangga,Tidak ada,Jawa Timur,,"Need info, kalau tambah daya rumah prosesnya berapa lama ya?",,2,Pasang Baru
+20,11/2/2026 11:17,Mila Anjani,Rumah Tangga,Tidak ada,Banten,,kabel di tiang berasap lalu listrik rumah putus. api kecilnya masih ada,Gang Mawar RT 02,10,Kabel Bahaya
+21,11/2/2026 13:05,Arman Wijaya,Rumah Tangga,Tidak ada,DKI Jakarta,,"Saya petugas rumah sakit, kabel servis di halaman rumah pribadi terkelupas dan kena genangan.",Jalan Puspa 6,9,Kabel Bahaya
+22,11/2/2026 14:42,Salsa Nirmala,Rumah Tangga,Tidak ada,Jawa Barat,,Lampu kedip terus.,Cibinong,3,Tegangan Tidak Stabil
+23,11/3/2026 8:09,Toko Purnama,Bisnis dan Usaha,Usaha swasta,DKI Jakarta,,"TAGIHN TOKO NAIK GILA!!! meter tetap menunjukkan angka biasa, ini salah hitung kah?",Ruko Sentra Niaga A-5,3,Tagihan
+24,11/3/2026 8:57,Kedai Sore,Bisnis dan Usaha,Usaha swasta,Jawa Barat,,"token masuk, tapi meter bilang gagal; di invoice juga ada biaya aneh. tolong dicek yang paling dulu",Jalan Raya Cibaduyut 91,5,Meteran
+25,11/3/2026 9:31,Laras Florist,Bisnis dan Usaha,Usaha swasta,DI Yogyakarta,,"TOLONGG, meter prabayar bunyi terus sejak pagi!!!",ruko,3,Meteran
+26,11/3/2026 10:44,Bengkel Roda Jaya,Bisnis dan Usaha,Usaha swasta,Jawa Timur,,"SUDH 3 HARI laporan pasang baru tidak ada kabar, usaha belum bisa buka!!!",Jalan Veteran 22,7,Pasang Baru
+27,11/3/2026 11:26,Kantor Karya Mandiri,Bisnis dan Usaha,Usaha swasta,Banten,,"cs bilang teknisi datang kemarin, ternyata nggak muncul. layanan follow-upnya bagaimana?",Kawasan Komersial B-12,4,Pelayanan
+28,11/3/2026 12:18,PT Cakra Baja,Industri,Usaha swasta,Banten,,Voltage di panel produksi melonjak pelan sejak tadi; kabel terminal mulai hangat. operasi kami hentikan.,Zona Industri Barat Blok 4,10,Tegangan Tidak Stabil
+29,11/3/2026 13:03,CV Pangan Lestari,Industri,Usaha swasta,Jawa Barat,,"Tagihan pabrik tampak dua kali lipat, padahal bacaan meter yang kami catat tidak sebesar itu.",Kawasan Produksi C,5,Tagihan
+30,11/3/2026 13:49,PT Sentosa Kemasan,Industri,Usaha swasta,DKI Jakarta,,Meter pabrik error.,area mesin,5,Meteran
+31,11/3/2026 14:22,UD Logam Prima,Industri,Usaha swasta,Jawa Timur,,"LISTRIK PADAM DI LINE PRODUKSI, pengiriman hari ini tertahan total!!!",Jalan Industri 8,8,Mati Listrik
+32,11/3/2026 15:08,Puskesmas Harapan,Layanan Publik,Kesehatan,Jawa Tengah,,"ruang observasi mati listrik, hotline juga belum memberi kepastian. genset tinggal sedikit bahan bakarnya",Jalan Sehat 1,8,Mati Listrik
+33,11/3/2026 15:40,Unit Layanan Kecamatan,Layanan Publik,Kementerian atau lembaga,DKI Jakarta,,"Di rumah pribadi saya meter tampak normal, cuma mau tanya tarif malam berlaku jam berapa?",Rumah dinas Blok 2,1,Lainnya
+34,11/3/2026 16:12,SD Nusantara,Layanan Publik,Pendidikan,Jawa Barat,,"kelas masih ada listrik, tetapi pelayanan petugas kemarin kurang jelas soal jadwal pemeriksaan.",Jalan Pendidikan 10,4,Pelayanan
+35,11/3/2026 16:45,Perpustakaan Kota,Layanan Publik,Kementerian atau lembaga,DI Yogyakarta,,laporan kami ditutup padahal listrik belum stabil; petugas tidak memberi penjelasan lanjut.,Jalan Buku 3,7,Pelayanan
+36,11/3/2026 17:18,Posyandu Melati,Layanan Publik,Kesehatan,Jawa Timur,,"aliran listrik putus sebentar lalu kembali, apakah perlu laporan baru?",RW 05 Kelurahan Suka,4,Mati Listrik
+37,11/3/2026 18:02,Komunitas Hijau,Lainnya,Lainnya,Banten,,Terima kasih PLN.,Balai Warga,1,Lainnya
+38,11/3/2026 19:11,Ruang Bersama,Lainnya,Lainnya,DKI Jakarta,,"Kalau pindah meter, syarat umum apa ya?",,1,Lainnya
