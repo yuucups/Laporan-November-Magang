@@ -1,0 +1,39 @@
+﻿urutan,id,nama,kelompok,golongan,afiliasi,jenis,tingkat,perlu_cek_petugas,keluhan
+1,35,Perpustakaan Kota,Petinggi,Layanan Publik,Kementerian atau lembaga,Pelayanan,Tinggi,,laporan kami ditutup padahal listrik belum stabil; petugas tidak memberi penjelasan lanjut.
+2,2,Sari Wulandari,Petinggi,Layanan Publik,Kementerian atau lembaga,Mati Listrik,Sedang,,"saya dari instansi pemerintah, gedung kami mati listrik dari pagi, urgent sekali, mohon segera ditangani"
+3,3,Sekretariat Ditjen Pajak,Petinggi,Layanan Publik,Kementerian atau lembaga,Tagihan,Ringan,,"mohon pengecekan, tagihan bulan lalu berbeda dengan pemakaian, tidak terlalu mendesak, bisa ditindaklanjuti minggu depan"
+4,33,Unit Layanan Kecamatan,Petinggi,Layanan Publik,Kementerian atau lembaga,Lainnya,Ringan,,"Di rumah pribadi saya meter tampak normal, cuma mau tanya tarif malam berlaku jam berapa?"
+5,28,PT Cakra Baja,Institusi Strategis,Industri,Usaha swasta,Tegangan Tidak Stabil,Darurat,,Voltage di panel produksi melonjak pelan sejak tadi; kabel terminal mulai hangat. operasi kami hentikan.
+6,31,UD Logam Prima,Institusi Strategis,Industri,Usaha swasta,Mati Listrik,Tinggi,,"LISTRIK PADAM DI LINE PRODUKSI, pengiriman hari ini tertahan total!!!"
+7,8,Bagus Setiawan,Institusi Strategis,Industri,Usaha swasta,Tegangan Tidak Stabil,Tinggi,,tegangan turun terus sejak siang. mesin produksi berhenti dan pesanan tidak bisa selesai
+8,11,Siti Rahmah,Institusi Strategis,Layanan Publik,Kesehatan,Mati Listrik,Tinggi,,"listrik mati di ruang tunggu puskesmas, genset sudah dipakai tapi kapasitasnya terbatas. urgent"
+9,32,Puskesmas Harapan,Institusi Strategis,Layanan Publik,Kesehatan,Mati Listrik,Tinggi,,"ruang observasi mati listrik, hotline juga belum memberi kepastian. genset tinggal sedikit bahan bakarnya"
+10,4,Yusuf,Institusi Strategis,Rumah Tangga,BUMN atau BUMD,Mati Listrik,Sedang,,"di rumah aku sudah padam listrik 1 jam, tolong kerumah untuk cek"
+11,29,CV Pangan Lestari,Institusi Strategis,Industri,Usaha swasta,Tagihan,Sedang,,"Tagihan pabrik tampak dua kali lipat, padahal bacaan meter yang kami catat tidak sebesar itu."
+12,30,PT Sentosa Kemasan,Institusi Strategis,Industri,Usaha swasta,Meteran,Sedang,,Meter pabrik error.
+13,7,Nadia Fitria,Institusi Strategis,Layanan Publik,Pendidikan,Tegangan Tidak Stabil,Sedang,,lampu di beberapa kelas sering redup lalu terang lagi. takut perangkat komputer rusak
+14,34,SD Nusantara,Institusi Strategis,Layanan Publik,Pendidikan,Pelayanan,Sedang,,"kelas masih ada listrik, tetapi pelayanan petugas kemarin kurang jelas soal jadwal pemeriksaan."
+15,36,Posyandu Melati,Institusi Strategis,Layanan Publik,Kesehatan,Mati Listrik,Sedang,,"aliran listrik putus sebentar lalu kembali, apakah perlu laporan baru?"
+16,15,Nara Putri,Rakyat biasa,Rumah Tangga,Tidak ada,Kabel Bahaya,Darurat,,KABEL JATUH DEPAN RUMAH!!!
+17,20,Mila Anjani,Rakyat biasa,Rumah Tangga,Tidak ada,Kabel Bahaya,Darurat,,kabel di tiang berasap lalu listrik rumah putus. api kecilnya masih ada
+18,16,Raka Mahendra,Rakyat biasa,Rumah Tangga,Tidak ada,Kabel Bahaya,Darurat,,"Saya dari sekolah dekat sini, ada kabel terbuka di pagar rumah saya. kelihatannya tenang tapi please cek."
+19,1,Budi Santoso,Rakyat biasa,Rumah Tangga,Tidak ada,Kabel Bahaya,Darurat,,"bang tolong dong, kabel listrik putus menjuntai di depan rumah, ada anak2 lewat, bahaya banget!! cepat ya"
+20,21,Arman Wijaya,Rakyat biasa,Rumah Tangga,Tidak ada,Kabel Bahaya,Darurat,,"Saya petugas rumah sakit, kabel servis di halaman rumah pribadi terkelupas dan kena genangan."
+21,9,Maya Lestari,Rakyat biasa,Rumah Tangga,Tidak ada,Kabel Bahaya,Darurat,,kabel dari tiang dekat pagar rumah lepas dan nyaris kena atap. hujan deras sekarang
+22,17,Lina Kurnia,Rakyat biasa,Rumah Tangga,Tidak ada,Tegangan Tidak Stabil,Tinggi,,"listrik nyala-mati, meter juga sempat bunyi. kulkas jadi off beberapa kali"
+23,26,Bengkel Roda Jaya,Rakyat biasa,Bisnis dan Usaha,Usaha swasta,Pasang Baru,Tinggi,,"SUDH 3 HARI laporan pasang baru tidak ada kabar, usaha belum bisa buka!!!"
+24,5,Rani Prameswari,Rakyat biasa,Rumah Tangga,Tidak ada,Mati Listrik,Sedang,,"listrik mati sejak jam 6 pagi, kulkas jadi tidak dingin dan anak saya mau sekolah online"
+25,24,Kedai Sore,Rakyat biasa,Bisnis dan Usaha,Usaha swasta,Meteran,Sedang,,"token masuk, tapi meter bilang gagal; di invoice juga ada biaya aneh. tolong dicek yang paling dulu"
+26,14,Rizky Aditya,Rakyat biasa,Lainnya,Lainnya,Meteran,Sedang,,"meter di rumah bunyi terus dan layar kadang blank, pls bantu cek karena takut ada masalah"
+27,27,Kantor Karya Mandiri,Rakyat biasa,Bisnis dan Usaha,Usaha swasta,Pelayanan,Sedang,,"cs bilang teknisi datang kemarin, ternyata nggak muncul. layanan follow-upnya bagaimana?"
+28,6,Dimas Kurniawan,Rakyat biasa,Bisnis dan Usaha,Usaha swasta,Meteran,Sedang,,token di meteran sudah dibeli tapi angkanya selalu gagal dimasukkan. sudah coba berkali kali
+29,13,Intan Permata,Rakyat biasa,Bisnis dan Usaha,Usaha swasta,Pelayanan,Sedang,,petugas yang datang kemarin bilang akan kembali sore tapi tidak ada kabar sampai sekarang
+30,22,Salsa Nirmala,Rakyat biasa,Rumah Tangga,Tidak ada,Tegangan Tidak Stabil,Ringan,,Lampu kedip terus.
+31,23,Toko Purnama,Rakyat biasa,Bisnis dan Usaha,Usaha swasta,Tagihan,Ringan,,"TAGIHN TOKO NAIK GILA!!! meter tetap menunjukkan angka biasa, ini salah hitung kah?"
+32,25,Laras Florist,Rakyat biasa,Bisnis dan Usaha,Usaha swasta,Meteran,Ringan,,"TOLONGG, meter prabayar bunyi terus sejak pagi!!!"
+33,10,Arif Maulana,Rakyat biasa,Bisnis dan Usaha,Usaha swasta,Tagihan,Ringan,,tagihan bulan ini naik banyak padahal toko beberapa hari tutup. mohon dicek pemakaiannya
+34,18,Dewi Kartika,Rakyat biasa,Rumah Tangga,Tidak ada,Tegangan Tidak Stabil,Ringan,,"DARURAT!!! lampu kamar tdk terang, padahal cuma satu lampu sih"
+35,19,Farhan Akbar,Rakyat biasa,Rumah Tangga,Tidak ada,Pasang Baru,Ringan,,"Need info, kalau tambah daya rumah prosesnya berapa lama ya?"
+36,12,Fajar Nugroho,Rakyat biasa,Rumah Tangga,Tidak ada,Pasang Baru,Ringan,,mau pasang listrik baru untuk rumah kontrakan. prosedur dan jadwal survey bagaimana ya
+37,37,Komunitas Hijau,Rakyat biasa,Lainnya,Lainnya,Lainnya,Ringan,,Terima kasih PLN.
+38,38,Ruang Bersama,Rakyat biasa,Lainnya,Lainnya,Lainnya,Ringan,,"Kalau pindah meter, syarat umum apa ya?"
